@@ -366,32 +366,356 @@ pnpm build
 
 ---
 
-## 第七阶段：部署上线
+## 第七阶段：打包与部署
 
-### 7.1 GitHub Pages 部署
+### 7.1 构建打包
 
 ```bash
-# 1. 创建 GitHub 仓库
+# 执行构建
+pnpm build
 
-# 2. 修改配置（docusaurus.config.ts）
-url: 'https://用户名.github.io'
-baseUrl: '/仓库名/'
-organizationName: '用户名'
-projectName: '仓库名'
-
-# 3. 推送代码
-git remote add origin https://github.com/用户名/仓库名.git
-git push -u origin main
-
-# 4. 部署
-pnpm deploy
+# 构建产物在 build/ 目录
+ls build/
 ```
 
-### 7.2 其他部署选项
+**构建产物结构**：
+```
+build/
+├── index.html          # 首页
+├── 404.html            # 404页面
+├── sitemap.xml         # 站点地图
+├── assets/             # JS/CSS 资源
+├── docs/               # 文档页面
+│   ├── intro/
+│   ├── basics/
+│   └── ...
+└── img/                # 图片资源
+```
 
-- **Vercel**：`vercel` 一键部署
-- **Netlify**：连接 GitHub 仓库自动部署
-- **自托管**：`pnpm build` 后上传 `build/` 目录
+---
+
+### 7.2 GitHub Pages 部署
+
+#### 方式一：使用 Docusaurus 部署命令（推荐）
+
+**步骤 1：修改配置**
+
+编辑 `docusaurus.config.ts`：
+
+```typescript
+const config: Config = {
+  url: 'https://用户名.github.io',
+  baseUrl: '/仓库名/',           // 如果是 用户名.github.io 仓库，则用 '/'
+  organizationName: '用户名',    // GitHub 用户名或组织名
+  projectName: '仓库名',         // GitHub 仓库名
+  deploymentBranch: 'gh-pages', // 部署分支
+  trailingSlash: false,
+};
+```
+
+**步骤 2：创建 GitHub 仓库**
+
+```bash
+# 在 GitHub 上创建新仓库（不要初始化 README）
+
+# 添加远程仓库
+git remote add origin https://github.com/用户名/仓库名.git
+
+# 推送代码
+git push -u origin main
+```
+
+**步骤 3：执行部署**
+
+```bash
+# 使用 SSH（推荐）
+USE_SSH=true pnpm deploy
+
+# 或使用 HTTPS（需要输入密码/token）
+GIT_USER=用户名 pnpm deploy
+```
+
+**步骤 4：配置 GitHub Pages**
+
+1. 进入仓库 Settings → Pages
+2. Source 选择 `Deploy from a branch`
+3. Branch 选择 `gh-pages` / `/ (root)`
+4. 点击 Save
+
+**访问地址**：`https://用户名.github.io/仓库名/`
+
+#### 方式二：GitHub Actions 自动部署
+
+创建 `.github/workflows/deploy.yml`：
+
+```yaml
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v2
+        with:
+          version: 8
+
+      - name: Install dependencies
+        run: pnpm install
+
+      - name: Build
+        run: pnpm build
+
+      - name: Deploy
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./build
+```
+
+---
+
+### 7.3 Cloudflare Pages 部署
+
+#### 方式一：连接 Git 仓库（推荐）
+
+**步骤 1：登录 Cloudflare Dashboard**
+
+访问 https://dash.cloudflare.com → Pages
+
+**步骤 2：创建项目**
+
+1. 点击 `Create a project`
+2. 选择 `Connect to Git`
+3. 授权并选择 GitHub 仓库
+
+**步骤 3：配置构建设置**
+
+```
+Framework preset: None（或选择 Docusaurus）
+Build command: pnpm build
+Build output directory: build
+Root directory: /（如果是 monorepo 则指定子目录）
+```
+
+**环境变量**（如需要）：
+```
+NODE_VERSION: 20
+```
+
+**步骤 4：部署**
+
+点击 `Save and Deploy`，等待构建完成
+
+**访问地址**：`https://项目名.pages.dev`
+
+#### 方式二：直接上传（无需 Git）
+
+```bash
+# 1. 安装 Wrangler CLI
+pnpm add -g wrangler
+
+# 2. 登录 Cloudflare
+wrangler login
+
+# 3. 构建
+pnpm build
+
+# 4. 部署
+wrangler pages deploy build --project-name=项目名
+```
+
+#### 自定义域名
+
+1. 进入 Cloudflare Pages 项目设置
+2. Custom domains → Add custom domain
+3. 输入域名，按提示配置 DNS
+
+---
+
+### 7.4 Nginx 静态服务器部署
+
+#### 步骤 1：构建并上传
+
+```bash
+# 本地构建
+pnpm build
+
+# 打包 build 目录
+tar -czvf website.tar.gz build/
+
+# 上传到服务器
+scp website.tar.gz user@server:/tmp/
+
+# SSH 到服务器
+ssh user@server
+
+# 解压到网站目录
+sudo tar -xzvf /tmp/website.tar.gz -C /var/www/
+sudo mv /var/www/build /var/www/life-handbook
+```
+
+#### 步骤 2：配置 Nginx
+
+创建配置文件 `/etc/nginx/sites-available/life-handbook`：
+
+```nginx
+server {
+    listen 80;
+    server_name your-domain.com;  # 替换为你的域名
+
+    root /var/www/life-handbook;
+    index index.html;
+
+    # Gzip 压缩
+    gzip on;
+    gzip_types text/plain text/css application/json application/javascript text/xml application/xml;
+
+    # 静态资源缓存
+    location ~* \.(js|css|png|jpg|jpeg|gif|ico|svg|woff|woff2)$ {
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+    }
+
+    # SPA 路由支持
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    # 404 页面
+    error_page 404 /404.html;
+}
+```
+
+#### 步骤 3：启用配置
+
+```bash
+# 创建软链接
+sudo ln -s /etc/nginx/sites-available/life-handbook /etc/nginx/sites-enabled/
+
+# 测试配置
+sudo nginx -t
+
+# 重载 Nginx
+sudo systemctl reload nginx
+```
+
+#### 步骤 4：配置 HTTPS（推荐）
+
+```bash
+# 安装 Certbot
+sudo apt install certbot python3-certbot-nginx
+
+# 自动配置 SSL
+sudo certbot --nginx -d your-domain.com
+
+# 自动续期测试
+sudo certbot renew --dry-run
+```
+
+#### 配置子路径部署
+
+如果网站部署在子路径（如 `example.com/docs/`）：
+
+1. 修改 `docusaurus.config.ts`：
+```typescript
+baseUrl: '/docs/',
+```
+
+2. Nginx 配置：
+```nginx
+location /docs/ {
+    alias /var/www/life-handbook/;
+    try_files $uri $uri/ /docs/index.html;
+}
+```
+
+---
+
+### 7.5 Vercel 部署
+
+#### 方式一：命令行部署
+
+```bash
+# 1. 安装 Vercel CLI
+pnpm add -g vercel
+
+# 2. 登录
+vercel login
+
+# 3. 部署（首次会创建项目）
+vercel
+
+# 4. 生产部署
+vercel --prod
+```
+
+#### 方式二：连接 Git 仓库
+
+1. 访问 https://vercel.com
+2. Import Git Repository
+3. 选择仓库，自动检测 Docusaurus
+4. 点击 Deploy
+
+**访问地址**：`https://项目名.vercel.app`
+
+---
+
+### 7.6 Netlify 部署
+
+#### 方式一：拖拽部署
+
+1. 执行 `pnpm build`
+2. 访问 https://app.netlify.com/drop
+3. 将 `build/` 文件夹拖入页面
+
+#### 方式二：连接 Git 仓库
+
+1. 访问 https://app.netlify.com
+2. Add new site → Import an existing project
+3. 选择 GitHub 仓库
+4. 配置构建设置：
+   - Build command: `pnpm build`
+   - Publish directory: `build`
+
+**访问地址**：`https://项目名.netlify.app`
+
+---
+
+### 7.7 部署配置对照表
+
+| 平台 | baseUrl 配置 | 构建命令 | 输出目录 |
+|-----|-------------|---------|---------|
+| GitHub Pages (仓库名) | `/仓库名/` | `pnpm build` | `build` |
+| GitHub Pages (用户站点) | `/` | `pnpm build` | `build` |
+| Cloudflare Pages | `/` | `pnpm build` | `build` |
+| Vercel | `/` | `pnpm build` | `build` |
+| Netlify | `/` | `pnpm build` | `build` |
+| Nginx (根路径) | `/` | `pnpm build` | `build` |
+| Nginx (子路径) | `/子路径/` | `pnpm build` | `build` |
+
+---
+
+### 7.8 部署后检查清单
+
+- [ ] 首页正常加载
+- [ ] 所有文档页面可访问
+- [ ] 内部链接跳转正常
+- [ ] 图片和静态资源加载正常
+- [ ] 移动端响应正常
+- [ ] HTTPS 证书有效（如配置）
+- [ ] 404 页面正常显示
 
 ---
 
