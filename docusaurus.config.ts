@@ -113,7 +113,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `版权所有 ${new Date().getFullYear()} 人生必备手册。使用 Docusaurus 构建。`,
+      copyright: '',
     },
 
     // 代码高亮
