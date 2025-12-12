@@ -66,6 +66,11 @@ const config: Config = {
     navbar: {
       title: '人生必备手册',
       hideOnScroll: true,
+      logo: {
+        alt: '人生必备手册',
+        src: 'img/logo.svg',
+        href: '/intro',
+      },
       items: [
         {
           type: 'docSidebar',
