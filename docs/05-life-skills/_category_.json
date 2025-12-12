@@ -1,0 +1,11 @@
+{
+  "label": "生活技能手册",
+  "position": 5,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "title": "生活技能手册",
+    "description": "数字生活 - 高质量生活指南",
+    "slug": "/life-skills"
+  }
+}
