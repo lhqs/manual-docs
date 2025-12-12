@@ -32,11 +32,10 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          routeBasePath: '/', // 文档作为首页
           showLastUpdateTime: true,
           breadcrumbs: true,
         },
-        blog: false, // 禁用博客
+        blog: false,
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -46,15 +45,6 @@ const config: Config = {
 
   themeConfig: {
     image: 'img/social-card.png',
-
-    // 顶部公告栏
-    announcementBar: {
-      id: 'handbook_intro',
-      content: '系统化的人生操作系统，涵盖健康、能力、关系、智慧、生活、意义、创造七大维度',
-      backgroundColor: '#ecfdf5',
-      textColor: '#065f46',
-      isCloseable: true,
-    },
 
     colorMode: {
       defaultMode: 'light',
@@ -69,27 +59,26 @@ const config: Config = {
       logo: {
         alt: '人生必备手册',
         src: 'img/logo.svg',
-        href: '/intro',
       },
       items: [
         {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: '开始阅读',
+          label: '全部手册',
         },
         {
           type: 'dropdown',
           label: '快速导航',
           position: 'left',
           items: [
-            { label: '基础生存', to: '/basics' },
-            { label: '能力发展', to: '/development' },
-            { label: '关系经营', to: '/relationships' },
-            { label: '人生智慧', to: '/wisdom' },
-            { label: '生活技能', to: '/life-skills' },
-            { label: '意义价值', to: '/meaning' },
-            { label: '创造审美', to: '/creativity' },
+            { label: '基础生存', to: '/docs/basics' },
+            { label: '能力发展', to: '/docs/development' },
+            { label: '关系经营', to: '/docs/relationships' },
+            { label: '人生智慧', to: '/docs/wisdom' },
+            { label: '生活技能', to: '/docs/life-skills' },
+            { label: '意义价值', to: '/docs/meaning' },
+            { label: '创造审美', to: '/docs/creativity' },
           ],
         },
       ],
@@ -102,25 +91,25 @@ const config: Config = {
         {
           title: '核心手册',
           items: [
-            { label: '健康管理', to: '/basics/health' },
-            { label: '时间管理', to: '/development/time-management' },
-            { label: '人生规划', to: '/wisdom/life-planning' },
+            { label: '健康管理', to: '/docs/basics/health' },
+            { label: '时间管理', to: '/docs/development/time-management' },
+            { label: '人生规划', to: '/docs/wisdom/life-planning' },
           ],
         },
         {
           title: '推荐阅读',
           items: [
-            { label: '总览', to: '/intro' },
-            { label: '自我认知', to: '/meaning/self-awareness' },
-            { label: '决策思维', to: '/wisdom/decision-making' },
+            { label: '总览', to: '/docs/intro' },
+            { label: '自我认知', to: '/docs/meaning/self-awareness' },
+            { label: '决策思维', to: '/docs/wisdom/decision-making' },
           ],
         },
         {
           title: '能力提升',
           items: [
-            { label: '学习成长', to: '/development/learning' },
-            { label: '职业发展', to: '/development/career' },
-            { label: '财务管理', to: '/development/finance' },
+            { label: '学习成长', to: '/docs/development/learning' },
+            { label: '职业发展', to: '/docs/development/career' },
+            { label: '财务管理', to: '/docs/development/finance' },
           ],
         },
       ],

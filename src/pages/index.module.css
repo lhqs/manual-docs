@@ -1,0 +1,542 @@
+/**
+ * 人生必备手册 - 首页样式
+ * 设计理念：简洁、高级、有呼吸感
+ */
+
+.main {
+  overflow-x: hidden;
+}
+
+/* ============================
+   Hero Section
+   ============================ */
+
+.hero {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 8%;
+  background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 50%, #ffffff 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+[data-theme='dark'] .hero {
+  background: linear-gradient(135deg, #022c22 0%, #064e3b 50%, #0f172a 100%);
+}
+
+.heroContent {
+  flex: 1;
+  max-width: 600px;
+  z-index: 1;
+}
+
+.heroTitle {
+  font-size: 4rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  margin: 0 0 1rem;
+  background: linear-gradient(135deg, #047857 0%, #059669 50%, #10b981 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+[data-theme='dark'] .heroTitle {
+  background: linear-gradient(135deg, #34d399 0%, #6ee7b7 50%, #a7f3d0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.heroSubtitle {
+  font-size: 1.5rem;
+  color: #374151;
+  margin: 0 0 1rem;
+  font-weight: 500;
+}
+
+[data-theme='dark'] .heroSubtitle {
+  color: #d1d5db;
+}
+
+.heroDescription {
+  font-size: 1.125rem;
+  color: #6b7280;
+  margin: 0 0 2.5rem;
+  line-height: 1.7;
+}
+
+[data-theme='dark'] .heroDescription {
+  color: #9ca3af;
+}
+
+.heroActions {
+  display: flex;
+  gap: 1rem;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.875rem 2rem;
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.3);
+}
+
+.primaryButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(5, 150, 105, 0.4);
+  color: white;
+  text-decoration: none;
+}
+
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.875rem 2rem;
+  background: transparent;
+  color: #059669;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 2px solid #059669;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.secondaryButton:hover {
+  background: rgba(5, 150, 105, 0.1);
+  color: #047857;
+  text-decoration: none;
+}
+
+[data-theme='dark'] .secondaryButton {
+  color: #34d399;
+  border-color: #34d399;
+}
+
+[data-theme='dark'] .secondaryButton:hover {
+  background: rgba(52, 211, 153, 0.1);
+  color: #6ee7b7;
+}
+
+/* Hero Visual - 金字塔 */
+.heroVisual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.pyramidContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pyramidLevel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 3rem;
+  background: linear-gradient(
+    90deg,
+    rgba(5, 150, 105, calc(0.15 + var(--level) * 0.08)) 0%,
+    rgba(16, 185, 129, calc(0.15 + var(--level) * 0.08)) 100%
+  );
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #047857;
+  transition: all 0.3s ease;
+  width: calc(100px + var(--level) * 40px);
+}
+
+[data-theme='dark'] .pyramidLevel {
+  background: linear-gradient(
+    90deg,
+    rgba(52, 211, 153, calc(0.1 + var(--level) * 0.05)) 0%,
+    rgba(110, 231, 183, calc(0.1 + var(--level) * 0.05)) 100%
+  );
+  color: #6ee7b7;
+}
+
+.pyramidLevel:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.2);
+}
+
+/* ============================
+   Dimensions Section
+   ============================ */
+
+.dimensions {
+  padding: 6rem 8%;
+  background: #ffffff;
+}
+
+[data-theme='dark'] .dimensions {
+  background: #0f172a;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.sectionHeader h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 1rem;
+  letter-spacing: -0.02em;
+}
+
+[data-theme='dark'] .sectionHeader h2 {
+  color: #f9fafb;
+}
+
+.sectionHeader p {
+  font-size: 1.125rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+[data-theme='dark'] .sectionHeader p {
+  color: #9ca3af;
+}
+
+.dimensionGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dimensionCard {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: #f9fafb;
+  border-radius: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+[data-theme='dark'] .dimensionCard {
+  background: #1e293b;
+}
+
+.dimensionCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+  border-color: var(--card-color);
+  text-decoration: none;
+}
+
+.dimensionIcon {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.dimensionInfo {
+  flex: 1;
+}
+
+.dimensionInfo h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 0.25rem;
+}
+
+[data-theme='dark'] .dimensionInfo h3 {
+  color: #f9fafb;
+}
+
+.dimensionSubtitle {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--card-color);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.dimensionInfo p {
+  font-size: 0.9375rem;
+  color: #6b7280;
+  margin: 0;
+  line-height: 1.5;
+}
+
+[data-theme='dark'] .dimensionInfo p {
+  color: #9ca3af;
+}
+
+.dimensionArrow {
+  font-size: 1.25rem;
+  color: #d1d5db;
+  transition: all 0.2s ease;
+}
+
+.dimensionCard:hover .dimensionArrow {
+  color: var(--card-color);
+  transform: translateX(4px);
+}
+
+/* ============================
+   Philosophy Section
+   ============================ */
+
+.philosophy {
+  padding: 6rem 8%;
+  background: linear-gradient(180deg, #f9fafb 0%, #ecfdf5 100%);
+}
+
+[data-theme='dark'] .philosophy {
+  background: linear-gradient(180deg, #1e293b 0%, #022c22 100%);
+}
+
+.philosophyContent {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.philosophyContent h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 3rem;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+[data-theme='dark'] .philosophyContent h2 {
+  color: #f9fafb;
+}
+
+.philosophyGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.philosophyItem {
+  text-align: center;
+  padding: 2rem;
+}
+
+.philosophyNumber {
+  font-size: 3rem;
+  font-weight: 800;
+  color: rgba(5, 150, 105, 0.2);
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+[data-theme='dark'] .philosophyNumber {
+  color: rgba(52, 211, 153, 0.2);
+}
+
+.philosophyItem h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 0.75rem;
+}
+
+[data-theme='dark'] .philosophyItem h3 {
+  color: #f9fafb;
+}
+
+.philosophyItem p {
+  font-size: 0.9375rem;
+  color: #6b7280;
+  margin: 0;
+  line-height: 1.6;
+}
+
+[data-theme='dark'] .philosophyItem p {
+  color: #9ca3af;
+}
+
+/* ============================
+   Quote Section
+   ============================ */
+
+.quote {
+  padding: 6rem 8%;
+  background: #ffffff;
+  text-align: center;
+}
+
+[data-theme='dark'] .quote {
+  background: #0f172a;
+}
+
+.quote blockquote {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+.quote blockquote p {
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: #374151;
+  line-height: 1.6;
+  margin: 0 0 0.5rem;
+  font-style: italic;
+}
+
+[data-theme='dark'] .quote blockquote p {
+  color: #d1d5db;
+}
+
+.quote blockquote p:last-child {
+  font-size: 1.25rem;
+  color: #059669;
+}
+
+[data-theme='dark'] .quote blockquote p:last-child {
+  color: #34d399;
+}
+
+/* ============================
+   CTA Section
+   ============================ */
+
+.cta {
+  padding: 6rem 8%;
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  margin: 0 0 1rem;
+}
+
+.cta p {
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0 0 2rem;
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  padding: 1rem 2.5rem;
+  background: white;
+  color: #047857;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.ctaButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  color: #047857;
+  text-decoration: none;
+}
+
+/* ============================
+   Responsive
+   ============================ */
+
+@media (max-width: 996px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 3rem 5%;
+    min-height: auto;
+  }
+
+  .heroTitle {
+    font-size: 2.5rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.25rem;
+  }
+
+  .heroActions {
+    justify-content: center;
+  }
+
+  .heroVisual {
+    margin-top: 2rem;
+  }
+
+  .pyramidLevel {
+    font-size: 0.75rem;
+    height: 2.5rem;
+    width: calc(80px + var(--level) * 30px);
+  }
+
+  .dimensions,
+  .philosophy,
+  .quote,
+  .cta {
+    padding: 4rem 5%;
+  }
+
+  .sectionHeader h2,
+  .philosophyContent h2 {
+    font-size: 2rem;
+  }
+
+  .quote blockquote p {
+    font-size: 1.25rem;
+  }
+
+  .quote blockquote p:last-child {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .heroTitle {
+    font-size: 2rem;
+  }
+
+  .heroActions {
+    flex-direction: column;
+  }
+
+  .primaryButton,
+  .secondaryButton {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .dimensionGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .philosophyGrid {
+    grid-template-columns: 1fr;
+  }
+}
