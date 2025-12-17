@@ -3,7 +3,9 @@ title: "时间管理手册"
 sidebar_label: "时间管理手册"
 sidebar_position: 2
 slug: /development/time-management
-keywords: [人生手册, 时间管理手册]
+description: "时间管理与效率提升手册，包含时间规划、任务管理、注意力控制、习惯养成等方法论。"
+keywords: [时间管理, 效率提升, 任务管理, 注意力管理, 习惯养成, 番茄工作法]
+image: /img/social-card.svg
 ---
 # 时间管理手册
 

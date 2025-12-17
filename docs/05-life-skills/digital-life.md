@@ -3,7 +3,9 @@ title: "数字生活手册"
 sidebar_label: "数字生活手册"
 sidebar_position: 1
 slug: /life-skills/digital-life
-keywords: [人生手册, 数字生活手册]
+description: "数字生活与信息管理指南，涵盖数字工具、信息安全、在线隐私、数字素养等内容。"
+keywords: [数字生活, 数字工具, 信息安全, 在线隐私, 数字素养, 效率工具]
+image: /img/social-card.svg
 ---
 # 数字生活手册
 

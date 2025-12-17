@@ -3,7 +3,9 @@ title: "危机应对手册"
 sidebar_label: "危机应对手册"
 sidebar_position: 3
 slug: /wisdom/crisis
-keywords: [人生手册, 危机应对手册]
+description: "危机应对与逆境突破手册，包括危机处理、逆境成长、反脆弱、压力管理等实用方法。"
+keywords: [危机应对, 逆境突破, 反脆弱, 压力管理, 逆境成长, 应急处理]
+image: /img/social-card.svg
 ---
 # 危机应对手册
 

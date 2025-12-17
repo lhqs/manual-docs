@@ -3,7 +3,9 @@ title: "精神修养手册"
 sidebar_label: "精神修养手册"
 sidebar_position: 2
 slug: /meaning/spirituality
-keywords: [人生手册, 精神修养手册]
+description: "精神修养与哲学思考手册，包括心灵成长、哲学思考、冥想修行、精神追求等内容。"
+keywords: [精神修养, 哲学思考, 心灵成长, 冥想, 精神追求, 内心平静]
+image: /img/social-card.svg
 ---
 # 精神修养手册
 

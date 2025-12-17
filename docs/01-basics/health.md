@@ -3,7 +3,9 @@ title: "健康管理手册"
 sidebar_label: "健康管理手册"
 sidebar_position: 1
 slug: /basics/health
-keywords: [人生手册, 健康管理手册]
+description: "全面的健康管理指南，涵盖饮食营养、运动健身、睡眠管理、体检预防等方面，帮助你建立科学的健康生活方式。"
+keywords: [健康管理, 饮食营养, 运动健身, 睡眠管理, 体检预防, 健康生活方式]
+image: /img/social-card.svg
 ---
 # 健康管理手册
 

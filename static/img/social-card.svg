@@ -1,0 +1,83 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景渐变 -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ecfdf5"/>
+      <stop offset="50%" style="stop-color:#f0fdf4"/>
+      <stop offset="100%" style="stop-color:#ffffff"/>
+    </linearGradient>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#047857"/>
+      <stop offset="50%" style="stop-color:#059669"/>
+      <stop offset="100%" style="stop-color:#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+
+  <!-- 装饰图案 -->
+  <circle cx="1100" cy="100" r="200" fill="#059669" fill-opacity="0.05"/>
+  <circle cx="100" cy="530" r="150" fill="#10b981" fill-opacity="0.05"/>
+
+  <!-- Logo 书本图标 -->
+  <g transform="translate(100, 200)">
+    <path d="M0 10C0 4.47715 4.47715 0 10 0H55C60.5228 0 65 4.47715 65 10V110C65 115.523 60.5228 120 55 120H10C4.47715 120 0 115.523 0 110V10Z" fill="#059669"/>
+    <path d="M65 10C65 4.47715 69.4772 0 75 0H120C125.523 0 130 4.47715 130 10V110C130 115.523 125.523 120 120 120H75C69.4772 120 65 115.523 65 110V10Z" fill="#10b981"/>
+    <rect x="60" y="0" width="10" height="120" fill="#047857"/>
+    <rect x="15" y="20" width="35" height="10" rx="5" fill="white" fill-opacity="0.8"/>
+    <rect x="15" y="40" width="30" height="7" rx="3.5" fill="white" fill-opacity="0.5"/>
+    <rect x="15" y="55" width="25" height="7" rx="3.5" fill="white" fill-opacity="0.5"/>
+    <rect x="80" y="20" width="35" height="10" rx="5" fill="white" fill-opacity="0.8"/>
+    <rect x="80" y="40" width="30" height="7" rx="3.5" fill="white" fill-opacity="0.5"/>
+    <rect x="80" y="55" width="25" height="7" rx="3.5" fill="white" fill-opacity="0.5"/>
+    <path d="M65 85C60 90 57 95 58 102C59 109 65 115 65 115C65 115 71 109 72 102C73 95 70 90 65 85Z" fill="#34d399"/>
+  </g>
+
+  <!-- 主标题 -->
+  <text x="280" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="800" fill="url(#titleGradient)">
+    人生必备手册
+  </text>
+
+  <!-- 副标题 -->
+  <text x="280" y="320" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="500" fill="#374151">
+    从生存到价值实现的完整路径
+  </text>
+
+  <!-- 七大维度标签 -->
+  <g transform="translate(280, 370)">
+    <rect x="0" y="0" width="100" height="36" rx="18" fill="#059669" fill-opacity="0.1"/>
+    <text x="50" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#059669">基础生存</text>
+
+    <rect x="115" y="0" width="100" height="36" rx="18" fill="#0891b2" fill-opacity="0.1"/>
+    <text x="165" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#0891b2">能力发展</text>
+
+    <rect x="230" y="0" width="100" height="36" rx="18" fill="#7c3aed" fill-opacity="0.1"/>
+    <text x="280" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#7c3aed">关系经营</text>
+
+    <rect x="345" y="0" width="100" height="36" rx="18" fill="#c026d3" fill-opacity="0.1"/>
+    <text x="395" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#c026d3">人生智慧</text>
+
+    <rect x="460" y="0" width="100" height="36" rx="18" fill="#ea580c" fill-opacity="0.1"/>
+    <text x="510" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#ea580c">生活技能</text>
+
+    <rect x="575" y="0" width="100" height="36" rx="18" fill="#ca8a04" fill-opacity="0.1"/>
+    <text x="625" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#ca8a04">意义价值</text>
+
+    <rect x="690" y="0" width="100" height="36" rx="18" fill="#dc2626" fill-opacity="0.1"/>
+    <text x="740" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#dc2626">创造审美</text>
+  </g>
+
+  <!-- 描述文字 -->
+  <text x="280" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="#6b7280">
+    系统化的人生操作系统，助你在关键时刻做出更好的选择
+  </text>
+
+  <!-- 网址 -->
+  <text x="280" y="550" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#059669">
+    docs.manual.ninthfeast.com
+  </text>
+
+  <!-- 底部装饰线 -->
+  <rect x="0" y="610" width="1200" height="20" fill="#059669"/>
+</svg>

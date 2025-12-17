@@ -3,7 +3,9 @@ title: "心理健康手册"
 sidebar_label: "心理健康手册"
 sidebar_position: 3
 slug: /basics/mental-health
-keywords: [人生手册, 心理健康手册]
+description: "心理健康维护手册，包含情绪管理、压力应对、心理调适、自我疗愈等方法，帮助你保持心理健康。"
+keywords: [心理健康, 情绪管理, 压力应对, 心理调适, 自我疗愈, 焦虑抑郁]
+image: /img/social-card.svg
 ---
 # 心理健康手册
 

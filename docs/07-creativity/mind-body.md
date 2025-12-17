@@ -3,7 +3,9 @@ title: "身心连接手册"
 sidebar_label: "身心连接手册"
 sidebar_position: 2
 slug: /creativity/mind-body
-keywords: [人生手册, 身心连接手册]
+description: "身心灵整合与全人发展指南，包括身心连接、正念练习、能量管理、全人健康等内容。"
+keywords: [身心灵, 全人发展, 正念, 能量管理, 身心健康, 整体健康]
+image: /img/social-card.svg
 ---
 # 身心连接手册
 

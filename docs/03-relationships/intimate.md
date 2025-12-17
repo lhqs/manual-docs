@@ -3,7 +3,9 @@ title: "亲密关系手册"
 sidebar_label: "亲密关系手册"
 sidebar_position: 1
 slug: /relationships/intimate
-keywords: [人生手册, 亲密关系手册]
+description: "亲密关系经营指南，涵盖恋爱技巧、婚姻经营、情感沟通、冲突解决等内容，帮助你建立幸福的亲密关系。"
+keywords: [亲密关系, 恋爱技巧, 婚姻经营, 情感沟通, 冲突解决, 两性关系]
+image: /img/social-card.svg
 ---
 # 亲密关系手册
 

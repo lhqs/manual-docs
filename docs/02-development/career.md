@@ -3,7 +3,9 @@ title: "职业发展手册"
 sidebar_label: "职业发展手册"
 sidebar_position: 3
 slug: /development/career
-keywords: [人生手册, 职业发展手册]
+description: "职业发展规划手册，包括职业选择、职场进阶、跳槽转型、领导力培养等实用指南。"
+keywords: [职业发展, 职业规划, 职场进阶, 跳槽转型, 领导力, 职场技能]
+image: /img/social-card.svg
 ---
 # 职业发展手册
 

@@ -3,7 +3,9 @@ title: "社交关系手册"
 sidebar_label: "社交关系手册"
 sidebar_position: 3
 slug: /relationships/social
-keywords: [人生手册, 社交关系手册]
+description: "社交关系与人脉经营手册，包括社交技巧、人脉构建、有效沟通、社交礼仪等实用内容。"
+keywords: [社交关系, 人脉经营, 社交技巧, 有效沟通, 人际交往, 社交礼仪]
+image: /img/social-card.svg
 ---
 # 社交关系手册
 

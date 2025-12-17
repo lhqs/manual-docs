@@ -3,7 +3,9 @@ title: "自我认知手册"
 sidebar_label: "自我认知手册"
 sidebar_position: 3
 slug: /meaning/self-awareness
-keywords: [人生手册, 自我认知手册]
+description: "自我认知与自我探索手册，包含性格分析、价值观探索、自我接纳、人格成长等内容。"
+keywords: [自我认知, 自我探索, 性格分析, 价值观, 自我接纳, 人格成长]
+image: /img/social-card.svg
 ---
 # 自我认知手册
 

@@ -3,7 +3,9 @@ title: "批判性思维手册"
 sidebar_label: "批判性思维手册"
 sidebar_position: 4
 slug: /creativity/critical-thinking
-keywords: [人生手册, 批判性思维手册]
+description: "批判性思维与逻辑思考手册，涵盖逻辑推理、论证分析、辨别谬误、独立思考等内容。"
+keywords: [批判性思维, 逻辑思考, 论证分析, 独立思考, 理性思维, 辨别谬误]
+image: /img/social-card.svg
 ---
 # 批判性思维手册
 

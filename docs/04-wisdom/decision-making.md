@@ -3,7 +3,9 @@ title: "决策思维手册"
 sidebar_label: "决策思维手册"
 sidebar_position: 2
 slug: /wisdom/decision-making
-keywords: [人生手册, 决策思维手册]
+description: "决策思维与判断力提升手册，包含决策框架、思维模型、认知偏差、理性决策等内容。"
+keywords: [决策思维, 思维模型, 理性决策, 认知偏差, 判断力, 系统思考]
+image: /img/social-card.svg
 ---
 # 决策思维手册
 

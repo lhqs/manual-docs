@@ -3,7 +3,9 @@ title: "人生规划手册"
 sidebar_label: "人生规划手册"
 sidebar_position: 1
 slug: /wisdom/life-planning
-keywords: [人生手册, 人生规划手册]
+description: "人生规划与目标设定指南，涵盖人生目标、阶段规划、战略思维、长期主义等内容。"
+keywords: [人生规划, 目标设定, 战略思维, 长期主义, 人生目标, 自我发展]
+image: /img/social-card.svg
 ---
 # 人生规划手册
 

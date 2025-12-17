@@ -3,7 +3,9 @@ title: "财务管理手册"
 sidebar_label: "财务管理手册"
 sidebar_position: 4
 slug: /development/finance
-keywords: [人生手册, 财务管理手册]
+description: "个人财务管理指南，涵盖理财规划、投资入门、保险配置、税务筹划等内容，帮助你实现财务自由。"
+keywords: [财务管理, 理财规划, 投资理财, 保险配置, 财务自由, 资产配置]
+image: /img/social-card.svg
 ---
 # 财务管理手册
 

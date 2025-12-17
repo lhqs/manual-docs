@@ -3,7 +3,9 @@ title: "价值实现手册"
 sidebar_label: "价值实现手册"
 sidebar_position: 1
 slug: /meaning/self-realization
-keywords: [人生手册, 价值实现手册]
+description: "价值实现与人生意义探索指南，涵盖使命发现、价值创造、成就感获取、人生意义等内容。"
+keywords: [价值实现, 人生意义, 使命感, 价值创造, 成就感, 自我实现]
+image: /img/social-card.svg
 ---
 # 价值实现手册
 

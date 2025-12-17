@@ -3,7 +3,9 @@ title: "安全防护手册"
 sidebar_label: "安全防护手册"
 sidebar_position: 2
 slug: /basics/safety
-keywords: [人生手册, 安全防护手册]
+description: "人身安全与财产安全防护指南，包括居家安全、出行安全、网络安全、防骗防盗等实用技能。"
+keywords: [安全防护, 人身安全, 财产安全, 网络安全, 防骗技巧]
+image: /img/social-card.svg
 ---
 # 安全防护手册
 

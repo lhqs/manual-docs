@@ -3,7 +3,9 @@ title: "审美修养手册"
 sidebar_label: "审美修养手册"
 sidebar_position: 1
 slug: /creativity/aesthetics
-keywords: [人生手册, 审美修养手册]
+description: "审美能力与艺术修养提升指南，包括审美培养、艺术欣赏、美学素养、生活美学等内容。"
+keywords: [审美能力, 艺术修养, 美学素养, 艺术欣赏, 生活美学, 审美教育]
+image: /img/social-card.svg
 ---
 # 审美修养手册
 

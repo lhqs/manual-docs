@@ -3,7 +3,9 @@ title: "学习成长手册"
 sidebar_label: "学习成长手册"
 sidebar_position: 1
 slug: /development/learning
-keywords: [人生手册, 学习成长手册]
+description: "高效学习方法指南，涵盖学习策略、记忆技巧、知识管理、终身学习等内容，助你持续提升认知能力。"
+keywords: [学习方法, 高效学习, 记忆技巧, 知识管理, 终身学习, 认知升级]
+image: /img/social-card.svg
 ---
 # 学习成长手册
 

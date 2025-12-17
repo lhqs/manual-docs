@@ -1,0 +1,38 @@
+# 人生必备手册 - robots.txt
+# https://docs.manual.ninthfeast.com
+
+User-agent: *
+Allow: /
+
+# 站点地图
+Sitemap: https://docs.manual.ninthfeast.com/sitemap.xml
+
+# 禁止爬取的路径
+Disallow: /search
+Disallow: /tags/
+
+# 搜索引擎优化
+# Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+# Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Baidu
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 1
+
+# 360
+User-agent: 360Spider
+Allow: /
+Crawl-delay: 2
+
+# Sogou
+User-agent: Sogou web spider
+Allow: /
+Crawl-delay: 2

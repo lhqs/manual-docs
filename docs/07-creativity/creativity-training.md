@@ -3,7 +3,9 @@ title: "创造力培养手册"
 sidebar_label: "创造力培养手册"
 sidebar_position: 3
 slug: /creativity/creativity-training
-keywords: [人生手册, 创造力培养手册]
+description: "创造力培养与创新思维手册，涵盖创意方法、创新思维、问题解决、想象力训练等内容。"
+keywords: [创造力, 创新思维, 创意方法, 问题解决, 想象力, 创意训练]
+image: /img/social-card.svg
 ---
 # 创造力培养手册
 

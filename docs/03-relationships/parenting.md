@@ -3,7 +3,9 @@ title: "子女教育手册"
 sidebar_label: "子女教育手册"
 sidebar_position: 2
 slug: /relationships/parenting
-keywords: [人生手册, 子女教育手册]
+description: "科学育儿与子女教育指南，涵盖早期教育、亲子沟通、习惯培养、教育规划等内容。"
+keywords: [子女教育, 育儿指南, 亲子沟通, 早期教育, 习惯培养, 家庭教育]
+image: /img/social-card.svg
 ---
 # 子女教育手册
 
