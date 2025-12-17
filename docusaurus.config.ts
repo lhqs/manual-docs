@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: '人生必备手册',
   tagline: '从生存到价值实现的完整路径 - 系统化的人生操作系统',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/favicon.svg',
 
   future: {
     v4: true,
@@ -42,6 +42,14 @@ const config: Config = {
       attributes: {
         name: 'keywords',
         content: '人生手册,生活指南,自我提升,健康管理,时间管理,职业发展,人际关系,心理健康,财务管理,人生规划,个人成长,生活智慧',
+      },
+    },
+    // Apple Touch Icon
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'apple-touch-icon',
+        href: '/img/apple-touch-icon.svg',
       },
     },
     // 网站验证 (可选，根据需要添加)

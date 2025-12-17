@@ -1,0 +1,24 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 圆角背景 -->
+  <rect width="180" height="180" rx="40" fill="#059669"/>
+
+  <!-- 书本形状 -->
+  <path d="M45 50C45 47.2386 47.2386 45 50 45H87C89.7614 45 92 47.2386 92 50V130C92 132.761 89.7614 135 87 135H50C47.2386 135 45 132.761 45 130V50Z" fill="white" fill-opacity="0.95"/>
+  <path d="M92 50C92 47.2386 94.2386 45 97 45H134C136.761 45 139 47.2386 139 50V130C139 132.761 136.761 135 134 135H97C94.2386 135 92 132.761 92 130V50Z" fill="white" fill-opacity="0.85"/>
+
+  <!-- 书脊 -->
+  <rect x="87" y="45" width="10" height="90" fill="#047857"/>
+
+  <!-- 装饰线条 - 左页 -->
+  <rect x="55" y="60" width="25" height="8" rx="4" fill="#059669"/>
+  <rect x="55" y="75" width="20" height="5" rx="2.5" fill="#059669" fill-opacity="0.6"/>
+  <rect x="55" y="85" width="15" height="5" rx="2.5" fill="#059669" fill-opacity="0.4"/>
+
+  <!-- 装饰线条 - 右页 -->
+  <rect x="104" y="60" width="25" height="8" rx="4" fill="#059669"/>
+  <rect x="104" y="75" width="20" height="5" rx="2.5" fill="#059669" fill-opacity="0.6"/>
+  <rect x="104" y="85" width="15" height="5" rx="2.5" fill="#059669" fill-opacity="0.4"/>
+
+  <!-- 生命叶子符号 -->
+  <path d="M92 100C87 107 84 114 85.5 122C87 130 92 135 92 135C92 135 97 130 98.5 122C100 114 97 107 92 100Z" fill="#34d399"/>
+</svg>
